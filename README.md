@@ -35,6 +35,6 @@
 
 ## Қорғау материалдары
 
-- [Жеті слайдтық презентация]([iris_presentation.pptx](https://github.com/user-attachments/files/35827692/iris_presentation.pptx) ) — файлды жүктеп алып, браузерде ашыңыз.
+- [Жеті слайдтық презентация](https://github.com/user-attachments/files/35827692/iris_presentation.pptx) — файлды жүктеп алып, браузерде ашыңыз.
 - [Қорғауға арналған баяндама мәтіні](Iris-korgau.docx)
 - [Сабақ жоспары, бағалау рубрикасы және өзара бағалау парағы](sabak.md)
